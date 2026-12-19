@@ -2,7 +2,7 @@
 
 A beautiful, responsive weather app that shows **real-time temperature, wind speed, humidity, pressure and forecasts for any place on Earth**. Built with plain HTML, CSS and JavaScript — no frameworks, no build step, and **no API key required**.
 
-**🔗 Live demo:** `https://<your-username>.github.io/<repo-name>/`
+**🔗 Live demo:** https://avinashmishra-07.github.io/vatavaranam/
 
 ## ✨ Features
 
@@ -26,19 +26,12 @@ A beautiful, responsive weather app that shows **real-time temperature, wind spe
 ## 🚀 Run locally
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/avinashmishra-07/vatavaranam.git
+cd vatavaranam
 # Option 1: just open index.html in your browser
 # Option 2: serve it
 python3 -m http.server 8000   # then visit http://localhost:8000
 ```
-
-## 🌍 Deploy free with GitHub Pages
-
-1. Push this folder to a GitHub repository.
-2. Go to **Settings → Pages**.
-3. Under **Source**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-4. After about a minute your site is live at `https://<your-username>.github.io/<repo-name>/`.
 
 ## 📁 Project structure
 
